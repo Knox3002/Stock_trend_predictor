@@ -4,6 +4,7 @@
 - `Stock_Trend_Prediction.ipynb` - Colab-ready notebook with data loading, preprocessing, label generation, model training, evaluation and plots.
 - `README.md` - this file.
 - `scaler.pkl` - saved scaler produced when you run the notebook (created at runtime).
+- `large_32.csv` - training dataset for model
 
 ## How to run (Google Colab)
 1. Open Google Colab.
